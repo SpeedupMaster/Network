@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T23:02:41.436Z",
+  "generated_at": "2026-12-05T22:38:15.468Z",
   "source": "MetaCubeX/meta-rules-dat",
   "ref": "meta",
   "upstream": {
-    "sha": "54d457cd387fbc64e10b66266406389a669c8156",
-    "date": "2026-12-04T11:11:24Z",
-    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/54d457cd387fbc64e10b66266406389a669c8156"
+    "sha": "1f909239a05c9c90b69ec153dfdd20477b9aba44",
+    "date": "2026-12-05T03:46:23Z",
+    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/1f909239a05c9c90b69ec153dfdd20477b9aba44"
   },
   "provider_manifest": "MetaCubeX_Providers.json",
   "output_dir": "Egern_RuleSets",
@@ -15,7 +15,7 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ads-all.list",
       "output": "Egern_RuleSets/category-ads-all.yaml",
       "fields": {
-        "domain_set": 159,
+        "domain_set": 161,
         "domain_suffix_set": 750
       },
       "no_resolve": false,
@@ -71,7 +71,7 @@
       "output": "Egern_RuleSets/geolocation-!cn.yaml",
       "fields": {
         "domain_set": 772,
-        "domain_suffix_set": 26481
+        "domain_suffix_set": 26483
       },
       "no_resolve": false,
       "unsupported": {}
@@ -81,8 +81,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.list",
       "output": "Egern_RuleSets/category-ai-chat-!cn.yaml",
       "fields": {
-        "domain_set": 37,
-        "domain_suffix_set": 186
+        "domain_set": 39,
+        "domain_suffix_set": 188
       },
       "no_resolve": false,
       "unsupported": {}
@@ -92,8 +92,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/openai.list",
       "output": "Egern_RuleSets/openai.yaml",
       "fields": {
-        "domain_set": 10,
-        "domain_suffix_set": 14
+        "domain_set": 12,
+        "domain_suffix_set": 16
       },
       "no_resolve": false,
       "unsupported": {}
