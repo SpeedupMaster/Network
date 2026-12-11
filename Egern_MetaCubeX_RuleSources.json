@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T06:08:30.063Z",
+  "generated_at": "2026-12-11T07:57:48.820Z",
   "source": "MetaCubeX/meta-rules-dat",
   "ref": "meta",
   "upstream": {
-    "sha": "8461da715c5570fd691cd5467cc3b19718ff2cae",
-    "date": "2026-12-09T06:57:06Z",
-    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/8461da715c5570fd691cd5467cc3b19718ff2cae"
+    "sha": "3acd6e891eec507cd083bcc0753b16fb78f130c7",
+    "date": "2026-12-10T10:37:44Z",
+    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/3acd6e891eec507cd083bcc0753b16fb78f130c7"
   },
   "provider_manifest": "MetaCubeX_Providers.json",
   "output_dir": "Egern_RuleSets",
@@ -16,7 +16,7 @@
       "output": "Egern_RuleSets/category-ads-all.yaml",
       "fields": {
         "domain_set": 161,
-        "domain_suffix_set": 750
+        "domain_suffix_set": 756
       },
       "no_resolve": false,
       "unsupported": {}
@@ -49,7 +49,7 @@
       "output": "Egern_RuleSets/geolocation-cn.yaml",
       "fields": {
         "domain_set": 46,
-        "domain_suffix_set": 5528
+        "domain_suffix_set": 5527
       },
       "no_resolve": false,
       "unsupported": {}
@@ -59,8 +59,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geoip/cn.list",
       "output": "Egern_RuleSets/cn-ip.yaml",
       "fields": {
-        "ip_cidr_set": 4133,
-        "ip_cidr6_set": 1269
+        "ip_cidr_set": 4137,
+        "ip_cidr6_set": 1287
       },
       "no_resolve": true,
       "unsupported": {}
@@ -70,7 +70,7 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/geolocation-!cn.list",
       "output": "Egern_RuleSets/geolocation-!cn.yaml",
       "fields": {
-        "domain_set": 772,
+        "domain_set": 771,
         "domain_suffix_set": 26489
       },
       "no_resolve": false,
@@ -82,7 +82,7 @@
       "output": "Egern_RuleSets/category-ai-chat-!cn.yaml",
       "fields": {
         "domain_set": 39,
-        "domain_suffix_set": 188
+        "domain_suffix_set": 190
       },
       "no_resolve": false,
       "unsupported": {}
@@ -147,8 +147,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geoip/google.list",
       "output": "Egern_RuleSets/google-ip.yaml",
       "fields": {
-        "ip_cidr_set": 3026,
-        "ip_cidr6_set": 3762
+        "ip_cidr_set": 3048,
+        "ip_cidr6_set": 3633
       },
       "no_resolve": true,
       "unsupported": {}
@@ -274,7 +274,7 @@
       "output": "Egern_RuleSets/facebook-ip.yaml",
       "fields": {
         "ip_cidr_set": 80,
-        "ip_cidr6_set": 44
+        "ip_cidr6_set": 43
       },
       "no_resolve": true,
       "unsupported": {}
@@ -739,7 +739,7 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geoip/cloudflare.list",
       "output": "Egern_RuleSets/cloudflare-ip.yaml",
       "fields": {
-        "ip_cidr_set": 824,
+        "ip_cidr_set": 820,
         "ip_cidr6_set": 79
       },
       "no_resolve": true,
