@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T08:04:21.274Z",
+  "generated_at": "2026-12-13T06:16:59.355Z",
   "source": "MetaCubeX/meta-rules-dat",
   "ref": "meta",
   "upstream": {
-    "sha": "8600f4938937951c63ab77764e067cc0254ba858",
-    "date": "2026-12-11T11:42:46Z",
-    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/8600f4938937951c63ab77764e067cc0254ba858"
+    "sha": "87817e7477e76c6f6ce55a6ea29c44ac0279fc1c",
+    "date": "2026-12-12T11:57:45Z",
+    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/87817e7477e76c6f6ce55a6ea29c44ac0279fc1c"
   },
   "provider_manifest": "MetaCubeX_Providers.json",
   "output_dir": "Egern_RuleSets",
@@ -59,8 +59,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geoip/cn.list",
       "output": "Egern_RuleSets/cn-ip.yaml",
       "fields": {
-        "ip_cidr_set": 4137,
-        "ip_cidr6_set": 1287
+        "ip_cidr_set": 4139,
+        "ip_cidr6_set": 1292
       },
       "no_resolve": true,
       "unsupported": {}
@@ -81,8 +81,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.list",
       "output": "Egern_RuleSets/category-ai-chat-!cn.yaml",
       "fields": {
-        "domain_set": 39,
-        "domain_suffix_set": 190
+        "domain_set": 45,
+        "domain_suffix_set": 192
       },
       "no_resolve": false,
       "unsupported": {}
@@ -114,8 +114,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google-gemini.list",
       "output": "Egern_RuleSets/google-gemini.yaml",
       "fields": {
-        "domain_set": 16,
-        "domain_suffix_set": 34
+        "domain_set": 22,
+        "domain_suffix_set": 35
       },
       "no_resolve": false,
       "unsupported": {}
@@ -136,7 +136,7 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google.list",
       "output": "Egern_RuleSets/google.yaml",
       "fields": {
-        "domain_set": 239,
+        "domain_set": 245,
         "domain_suffix_set": 840
       },
       "no_resolve": false,
