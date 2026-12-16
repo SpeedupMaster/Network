@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T07:38:36.067Z",
+  "generated_at": "2026-12-16T22:57:25.265Z",
   "source": "MetaCubeX/meta-rules-dat",
   "ref": "meta",
   "upstream": {
-    "sha": "fa9e75a7bee7fd9785e72cb6ecae4066373c3240",
-    "date": "2026-12-16T06:57:19Z",
-    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/fa9e75a7bee7fd9785e72cb6ecae4066373c3240"
+    "sha": "ab6b1e7b298350bc45f9cbcb318b98ea392749fe",
+    "date": "2026-12-16T14:15:12Z",
+    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/ab6b1e7b298350bc45f9cbcb318b98ea392749fe"
   },
   "provider_manifest": "MetaCubeX_Providers.json",
   "output_dir": "Egern_RuleSets",
@@ -49,7 +49,7 @@
       "output": "Egern_RuleSets/geolocation-cn.yaml",
       "fields": {
         "domain_set": 46,
-        "domain_suffix_set": 5525
+        "domain_suffix_set": 5528
       },
       "no_resolve": false,
       "unsupported": {}
@@ -82,7 +82,7 @@
       "output": "Egern_RuleSets/category-ai-chat-!cn.yaml",
       "fields": {
         "domain_set": 45,
-        "domain_suffix_set": 194
+        "domain_suffix_set": 196
       },
       "no_resolve": false,
       "unsupported": {}
@@ -93,7 +93,7 @@
       "output": "Egern_RuleSets/openai.yaml",
       "fields": {
         "domain_set": 12,
-        "domain_suffix_set": 16
+        "domain_suffix_set": 17
       },
       "no_resolve": false,
       "unsupported": {}
