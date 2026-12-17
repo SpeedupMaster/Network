@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T22:57:25.265Z",
+  "generated_at": "2026-12-17T20:23:37.112Z",
   "source": "MetaCubeX/meta-rules-dat",
   "ref": "meta",
   "upstream": {
-    "sha": "ab6b1e7b298350bc45f9cbcb318b98ea392749fe",
-    "date": "2026-12-16T14:15:12Z",
-    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/ab6b1e7b298350bc45f9cbcb318b98ea392749fe"
+    "sha": "76807ccacb0c5fa7fbaabd3653bd1b1071c7dc08",
+    "date": "2026-12-17T02:40:51Z",
+    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/76807ccacb0c5fa7fbaabd3653bd1b1071c7dc08"
   },
   "provider_manifest": "MetaCubeX_Providers.json",
   "output_dir": "Egern_RuleSets",
@@ -59,8 +59,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geoip/cn.list",
       "output": "Egern_RuleSets/cn-ip.yaml",
       "fields": {
-        "ip_cidr_set": 4139,
-        "ip_cidr6_set": 1292
+        "ip_cidr_set": 4134,
+        "ip_cidr6_set": 1293
       },
       "no_resolve": true,
       "unsupported": {}
@@ -71,7 +71,7 @@
       "output": "Egern_RuleSets/geolocation-!cn.yaml",
       "fields": {
         "domain_set": 777,
-        "domain_suffix_set": 26501
+        "domain_suffix_set": 26503
       },
       "no_resolve": false,
       "unsupported": {}
@@ -147,8 +147,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geoip/google.list",
       "output": "Egern_RuleSets/google-ip.yaml",
       "fields": {
-        "ip_cidr_set": 3048,
-        "ip_cidr6_set": 3633
+        "ip_cidr_set": 3035,
+        "ip_cidr6_set": 3628
       },
       "no_resolve": true,
       "unsupported": {}
@@ -274,7 +274,7 @@
       "output": "Egern_RuleSets/facebook-ip.yaml",
       "fields": {
         "ip_cidr_set": 80,
-        "ip_cidr6_set": 43
+        "ip_cidr6_set": 45
       },
       "no_resolve": true,
       "unsupported": {}
@@ -739,8 +739,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geoip/cloudflare.list",
       "output": "Egern_RuleSets/cloudflare-ip.yaml",
       "fields": {
-        "ip_cidr_set": 820,
-        "ip_cidr6_set": 79
+        "ip_cidr_set": 830,
+        "ip_cidr6_set": 80
       },
       "no_resolve": true,
       "unsupported": {}
