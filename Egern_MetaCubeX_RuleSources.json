@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T20:23:37.112Z",
+  "generated_at": "2026-12-19T19:37:18.912Z",
   "source": "MetaCubeX/meta-rules-dat",
   "ref": "meta",
   "upstream": {
-    "sha": "76807ccacb0c5fa7fbaabd3653bd1b1071c7dc08",
-    "date": "2026-12-17T02:40:51Z",
-    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/76807ccacb0c5fa7fbaabd3653bd1b1071c7dc08"
+    "sha": "65cb85b26572d5d803a17fb86fae9a17c3fa2c92",
+    "date": "2026-12-19T01:30:57Z",
+    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/65cb85b26572d5d803a17fb86fae9a17c3fa2c92"
   },
   "provider_manifest": "MetaCubeX_Providers.json",
   "output_dir": "Egern_RuleSets",
@@ -70,8 +70,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/geolocation-!cn.list",
       "output": "Egern_RuleSets/geolocation-!cn.yaml",
       "fields": {
-        "domain_set": 777,
-        "domain_suffix_set": 26503
+        "domain_set": 254,
+        "domain_suffix_set": 26557
       },
       "no_resolve": false,
       "unsupported": {}
@@ -179,7 +179,7 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/apple.list",
       "output": "Egern_RuleSets/apple.yaml",
       "fields": {
-        "domain_set": 251,
+        "domain_set": 253,
         "domain_suffix_set": 1420
       },
       "no_resolve": false,
