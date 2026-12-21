@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T19:37:18.912Z",
+  "generated_at": "2026-12-21T22:52:31.551Z",
   "source": "MetaCubeX/meta-rules-dat",
   "ref": "meta",
   "upstream": {
-    "sha": "65cb85b26572d5d803a17fb86fae9a17c3fa2c92",
-    "date": "2026-12-19T01:30:57Z",
-    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/65cb85b26572d5d803a17fb86fae9a17c3fa2c92"
+    "sha": "35c897fd08a7e79cdc5b75a8a7a8057baa52284f",
+    "date": "2026-12-21T01:27:42Z",
+    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/35c897fd08a7e79cdc5b75a8a7a8057baa52284f"
   },
   "provider_manifest": "MetaCubeX_Providers.json",
   "output_dir": "Egern_RuleSets",
@@ -49,7 +49,7 @@
       "output": "Egern_RuleSets/geolocation-cn.yaml",
       "fields": {
         "domain_set": 46,
-        "domain_suffix_set": 5528
+        "domain_suffix_set": 5537
       },
       "no_resolve": false,
       "unsupported": {}
@@ -71,7 +71,7 @@
       "output": "Egern_RuleSets/geolocation-!cn.yaml",
       "fields": {
         "domain_set": 254,
-        "domain_suffix_set": 26557
+        "domain_suffix_set": 26600
       },
       "no_resolve": false,
       "unsupported": {}
@@ -82,7 +82,7 @@
       "output": "Egern_RuleSets/category-ai-chat-!cn.yaml",
       "fields": {
         "domain_set": 45,
-        "domain_suffix_set": 196
+        "domain_suffix_set": 205
       },
       "no_resolve": false,
       "unsupported": {}
@@ -603,8 +603,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/riot.list",
       "output": "Egern_RuleSets/riot.yaml",
       "fields": {
-        "domain_set": 1,
-        "domain_suffix_set": 53
+        "domain_set": 2,
+        "domain_suffix_set": 74
       },
       "no_resolve": false,
       "unsupported": {}
@@ -718,7 +718,7 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/vercel.list",
       "output": "Egern_RuleSets/vercel.yaml",
       "fields": {
-        "domain_suffix_set": 27
+        "domain_suffix_set": 32
       },
       "no_resolve": false,
       "unsupported": {}
