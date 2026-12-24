@@ -3,8 +3,8 @@ domain_set:
   - "gog-cdn.akamaized.net"
   - "gog.qtlglb.com"
 domain_suffix_set:
-  - "gog.com"
   - "gog-services.com"
   - "gog-statics.com"
+  - "gog.com"
   - "gogalaxy.com"
   - "insights-collector.gog.com"
