@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T21:10:48.397Z",
+  "generated_at": "2026-12-26T19:58:27.861Z",
   "source": "MetaCubeX/meta-rules-dat",
   "ref": "meta",
   "upstream": {
-    "sha": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
-    "date": "2026-12-25T02:44:14Z",
-    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/d03eb1d1a9bf8daa5017c98c02595cf00b24d31c"
+    "sha": "e3cc6f2a78092bb9cd4edbdd86555443951fd714",
+    "date": "2026-12-26T02:31:35Z",
+    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/e3cc6f2a78092bb9cd4edbdd86555443951fd714"
   },
   "provider_manifest": "MetaCubeX_Providers.json",
   "output_dir": "Egern_RuleSets",
@@ -49,7 +49,7 @@
       "output": "Egern_RuleSets/geolocation-cn.yaml",
       "fields": {
         "domain_set": 46,
-        "domain_suffix_set": 8551
+        "domain_suffix_set": 8553
       },
       "no_resolve": false,
       "unsupported": {}
@@ -71,7 +71,7 @@
       "output": "Egern_RuleSets/geolocation-!cn.yaml",
       "fields": {
         "domain_set": 252,
-        "domain_suffix_set": 26681
+        "domain_suffix_set": 26682
       },
       "no_resolve": false,
       "unsupported": {}
