@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T00:32:25.395Z",
+  "generated_at": "2026-12-29T22:03:47.473Z",
   "source": "MetaCubeX/meta-rules-dat",
   "ref": "meta",
   "upstream": {
-    "sha": "339cbd70d827d5461fa04a83a11319a637cb5a87",
-    "date": "2026-12-28T02:18:03Z",
-    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/339cbd70d827d5461fa04a83a11319a637cb5a87"
+    "sha": "c3dbd7350b5bb4ec507cd13aa0e1d6f0811014e4",
+    "date": "2026-12-29T04:21:00Z",
+    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/c3dbd7350b5bb4ec507cd13aa0e1d6f0811014e4"
   },
   "provider_manifest": "MetaCubeX_Providers.json",
   "output_dir": "Egern_RuleSets",
@@ -15,7 +15,7 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ads-all.list",
       "output": "Egern_RuleSets/category-ads-all.yaml",
       "fields": {
-        "domain_set": 161,
+        "domain_set": 162,
         "domain_suffix_set": 755
       },
       "no_resolve": false,
@@ -70,8 +70,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/geolocation-!cn.list",
       "output": "Egern_RuleSets/geolocation-!cn.yaml",
       "fields": {
-        "domain_set": 252,
-        "domain_suffix_set": 26718
+        "domain_set": 253,
+        "domain_suffix_set": 26735
       },
       "no_resolve": false,
       "unsupported": {}
@@ -81,8 +81,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-chat-!cn.list",
       "output": "Egern_RuleSets/category-ai-chat-!cn.yaml",
       "fields": {
-        "domain_set": 54,
-        "domain_suffix_set": 199
+        "domain_set": 55,
+        "domain_suffix_set": 200
       },
       "no_resolve": false,
       "unsupported": {}
@@ -114,8 +114,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google-gemini.list",
       "output": "Egern_RuleSets/google-gemini.yaml",
       "fields": {
-        "domain_set": 31,
-        "domain_suffix_set": 30
+        "domain_set": 32,
+        "domain_suffix_set": 31
       },
       "no_resolve": false,
       "unsupported": {}
@@ -125,8 +125,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/youtube.list",
       "output": "Egern_RuleSets/youtube.yaml",
       "fields": {
-        "domain_set": 1,
-        "domain_suffix_set": 178
+        "domain_set": 7,
+        "domain_suffix_set": 187
       },
       "no_resolve": false,
       "unsupported": {}
@@ -137,7 +137,7 @@
       "output": "Egern_RuleSets/google.yaml",
       "fields": {
         "domain_set": 125,
-        "domain_suffix_set": 844
+        "domain_suffix_set": 858
       },
       "no_resolve": false,
       "unsupported": {}
@@ -179,7 +179,7 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/apple.list",
       "output": "Egern_RuleSets/apple.yaml",
       "fields": {
-        "domain_set": 248,
+        "domain_set": 249,
         "domain_suffix_set": 1420
       },
       "no_resolve": false,
@@ -200,7 +200,7 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/telegram.list",
       "output": "Egern_RuleSets/telegram.yaml",
       "fields": {
-        "domain_suffix_set": 21
+        "domain_suffix_set": 22
       },
       "no_resolve": false,
       "unsupported": {}
@@ -221,6 +221,7 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/twitter.list",
       "output": "Egern_RuleSets/twitter.yaml",
       "fields": {
+        "domain_set": 1,
         "domain_suffix_set": 24
       },
       "no_resolve": false,
@@ -645,7 +646,7 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/github.list",
       "output": "Egern_RuleSets/github.yaml",
       "fields": {
-        "domain_set": 31,
+        "domain_set": 11,
         "domain_suffix_set": 33
       },
       "no_resolve": false,
