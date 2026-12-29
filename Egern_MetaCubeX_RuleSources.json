@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T20:28:08.278Z",
+  "generated_at": "2026-12-29T00:32:25.395Z",
   "source": "MetaCubeX/meta-rules-dat",
   "ref": "meta",
   "upstream": {
-    "sha": "a8dc064e04882da27e3fd19c22c4f9498b235c66",
-    "date": "2026-12-27T01:47:38Z",
-    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/a8dc064e04882da27e3fd19c22c4f9498b235c66"
+    "sha": "339cbd70d827d5461fa04a83a11319a637cb5a87",
+    "date": "2026-12-28T02:18:03Z",
+    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/339cbd70d827d5461fa04a83a11319a637cb5a87"
   },
   "provider_manifest": "MetaCubeX_Providers.json",
   "output_dir": "Egern_RuleSets",
