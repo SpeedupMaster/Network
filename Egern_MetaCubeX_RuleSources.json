@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T22:03:47.473Z",
+  "generated_at": "2026-12-30T21:54:27.770Z",
   "source": "MetaCubeX/meta-rules-dat",
   "ref": "meta",
   "upstream": {
-    "sha": "c3dbd7350b5bb4ec507cd13aa0e1d6f0811014e4",
-    "date": "2026-12-29T04:21:00Z",
-    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/c3dbd7350b5bb4ec507cd13aa0e1d6f0811014e4"
+    "sha": "27b4681be210b4c2fcda963c48c5e8e1dfdead32",
+    "date": "2026-12-30T02:56:00Z",
+    "html_url": "https://github.com/MetaCubeX/meta-rules-dat/commit/27b4681be210b4c2fcda963c48c5e8e1dfdead32"
   },
   "provider_manifest": "MetaCubeX_Providers.json",
   "output_dir": "Egern_RuleSets",
@@ -15,8 +15,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ads-all.list",
       "output": "Egern_RuleSets/category-ads-all.yaml",
       "fields": {
-        "domain_set": 162,
-        "domain_suffix_set": 755
+        "domain_set": 163,
+        "domain_suffix_set": 741
       },
       "no_resolve": false,
       "unsupported": {}
@@ -49,7 +49,7 @@
       "output": "Egern_RuleSets/geolocation-cn.yaml",
       "fields": {
         "domain_set": 46,
-        "domain_suffix_set": 8553
+        "domain_suffix_set": 8582
       },
       "no_resolve": false,
       "unsupported": {}
@@ -70,8 +70,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/geolocation-!cn.list",
       "output": "Egern_RuleSets/geolocation-!cn.yaml",
       "fields": {
-        "domain_set": 253,
-        "domain_suffix_set": 26735
+        "domain_set": 254,
+        "domain_suffix_set": 26745
       },
       "no_resolve": false,
       "unsupported": {}
@@ -82,7 +82,7 @@
       "output": "Egern_RuleSets/category-ai-chat-!cn.yaml",
       "fields": {
         "domain_set": 55,
-        "domain_suffix_set": 200
+        "domain_suffix_set": 201
       },
       "no_resolve": false,
       "unsupported": {}
@@ -115,7 +115,7 @@
       "output": "Egern_RuleSets/google-gemini.yaml",
       "fields": {
         "domain_set": 32,
-        "domain_suffix_set": 31
+        "domain_suffix_set": 32
       },
       "no_resolve": false,
       "unsupported": {}
@@ -137,7 +137,7 @@
       "output": "Egern_RuleSets/google.yaml",
       "fields": {
         "domain_set": 125,
-        "domain_suffix_set": 858
+        "domain_suffix_set": 859
       },
       "no_resolve": false,
       "unsupported": {}
@@ -158,8 +158,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/microsoft.list",
       "output": "Egern_RuleSets/microsoft.yaml",
       "fields": {
-        "domain_set": 73,
-        "domain_suffix_set": 640
+        "domain_set": 71,
+        "domain_suffix_set": 643
       },
       "no_resolve": false,
       "unsupported": {}
@@ -221,7 +221,7 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/twitter.list",
       "output": "Egern_RuleSets/twitter.yaml",
       "fields": {
-        "domain_set": 1,
+        "domain_set": 2,
         "domain_suffix_set": 24
       },
       "no_resolve": false,
@@ -297,7 +297,7 @@
       "output": "Egern_RuleSets/tiktok.yaml",
       "fields": {
         "domain_set": 6,
-        "domain_suffix_set": 34
+        "domain_suffix_set": 38
       },
       "no_resolve": false,
       "unsupported": {}
@@ -401,6 +401,7 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/hbo.list",
       "output": "Egern_RuleSets/hbo.yaml",
       "fields": {
+        "domain_set": 1,
         "domain_suffix_set": 65
       },
       "no_resolve": false,
@@ -688,8 +689,8 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/azure.list",
       "output": "Egern_RuleSets/azure.yaml",
       "fields": {
-        "domain_set": 4,
-        "domain_suffix_set": 150
+        "domain_set": 2,
+        "domain_suffix_set": 152
       },
       "no_resolve": false,
       "unsupported": {}
@@ -990,7 +991,7 @@
       "output": "Egern_RuleSets/cn.yaml",
       "fields": {
         "domain_set": 43,
-        "domain_suffix_set": 108586
+        "domain_suffix_set": 108601
       },
       "no_resolve": false,
       "unsupported": {}

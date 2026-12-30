@@ -1,8 +1,6 @@
 domain_set:
   - "azure.microsoft.com"
   - "azuremarketplace.microsoft.com"
-  - "dc.applicationinsights.azure.com"
-  - "live.applicationinsights.azure.com"
 domain_suffix_set:
   - "21vbc.com"
   - "21vbluecloud.com"
@@ -11,6 +9,7 @@ domain_suffix_set:
   - "aadrm.com"
   - "aggresmart.com"
   - "apihub-internal.cn"
+  - "applicationinsights.azure.com"
   - "appserviceenvironment.cn"
   - "azchcdna.com"
   - "azchcdnb.com"
@@ -78,6 +77,7 @@ domain_suffix_set:
   - "azurecosmosdb.net"
   - "azurecr-test.cn"
   - "azurecr.cn"
+  - "azurecr.io"
   - "azuredatabricks.net"
   - "azuredevopslaunch.com"
   - "azuredigitaltwin.com"
@@ -120,7 +120,7 @@ domain_suffix_set:
   - "devopsms.com"
   - "gotcosmos.com"
   - "hdinsightservices.cn"
-  - "in.applicationinsights.azure.com"
+  - "int-azure-api.net"
   - "management-azure-devices-int.net"
   - "management-azure-devices-provisioning.cn"
   - "management-azure-devices.cn"
